@@ -41,7 +41,7 @@ document.addEventListener('DOMContentLoaded', () => {
     } else {
       // Pausa
       audio.pause();
-      playButton.innerHTML = '<span>▶</span> Assistir';
+      playButton.innerHTML = '<span>▶</span> Tocar a Musica';
       playButton.style.background = '#fff';
     }
   });
